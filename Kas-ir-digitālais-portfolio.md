@@ -1,0 +1,1 @@
+**Digitālais portfolio** ir elektriski veidots portfolio (visbiežāk interneta saite), kas parāda informāciju par tevi, tavām spējām, taviem veiktajiem darbiem un citu aktuālu informāciju, ko noderētu zināt lasītājam.
